@@ -14,6 +14,7 @@ a{color:#ff6ad5;text-decoration:none}a:hover{color:#ffffff}
 .hero-bg{background-image:linear-gradient(180deg,rgba(7,4,15,.35) 0%,rgba(7,4,15,.55) 55%,#07040f 100%),url(/assets/art.png);background-size:cover;background-position:center 30%}
 .om-bg{background-image:linear-gradient(90deg,#07040f 0%,rgba(7,4,15,.6) 45%,rgba(7,4,15,.15) 100%),url(/assets/buddha.png);background-size:cover;background-position:center}
 @media (max-width:600px){h1{font-size:clamp(38px,12vw,84px)!important;overflow-wrap:anywhere}}
+.lm-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:24px 16px}.lm-card{display:block;color:#ffffff}.lm-card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.5);transition:transform .25s ease}.lm-card:hover img{transform:translateY(-4px)}.lm-t{margin:12px 0 2px;font-family:Unbounded,sans-serif;font-weight:700;font-size:14px;line-height:1.3}.lm-s{margin:0;font-size:12px;color:#b3a6cc}@media (max-width:1100px){.lm-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.lm-card:nth-child(7){display:none}}@media (max-width:600px){.lm-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.lm-t{font-size:12px;margin-top:8px}.lm-s{font-size:11px}.lm-card img{border-radius:10px}}
 </style>
 </head>
 <body>
@@ -65,26 +66,41 @@ a{color:#ff6ad5;text-decoration:none}a:hover{color:#ffffff}
 <h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 32px; color: #ffffff">Latest music</h2>
 <a href="music" style="font-family: Rajdhani, sans-serif; font-weight: 700; letter-spacing: .18em; font-size: 15px">ALL RELEASES →</a>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 24px 18px">
-<a href="https://sharmatix.bandcamp.com/track/sharmatix-narayana" target="_blank" rel="noopener" style="display: block; color: #ffffff">
-<img src="/assets/narayana.jpg" alt="Narayana cover" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 16px; box-shadow: 0 18px 50px rgba(0,0,0,.5)">
-<p style="margin: 14px 0 2px; font-family: Unbounded, sans-serif; font-weight: 700; font-size: 17px">Narayana</p>
-<p style="margin: 0; font-size: 14px; color: #b3a6cc">Single · 2026</p>
+<div class="lm-grid">
+<a href="https://sharmatix.bandcamp.com/track/sharmatix-narayana" target="_blank" rel="noopener" class="lm-card">
+<img src="/assets/narayana.jpg" alt="Narayana cover" loading="lazy">
+<p class="lm-t">Narayana</p>
+<p class="lm-s">Single · 2026</p>
 </a>
-<a href="https://digitalom.bandcamp.com/track/ayani" target="_blank" rel="noopener" style="display: block; color: #ffffff">
-<img src="/assets/ayani.jpg" alt="Ayani cover" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 16px; box-shadow: 0 18px 50px rgba(0,0,0,.5)">
-<p style="margin: 14px 0 2px; font-family: Unbounded, sans-serif; font-weight: 700; font-size: 17px">Ayani</p>
-<p style="margin: 0; font-size: 14px; color: #b3a6cc">Single · 2025</p>
+<a href="https://digitalom.bandcamp.com/track/ayani" target="_blank" rel="noopener" class="lm-card">
+<img src="/assets/ayani.jpg" alt="Ayani cover" loading="lazy">
+<p class="lm-t">Ayani</p>
+<p class="lm-s">Single · 2025</p>
 </a>
-<a href="https://sharmatix.bandcamp.com/track/ital-sharmatix-piwke" target="_blank" rel="noopener" style="display: block; color: #ffffff">
-<img src="/assets/piwke.jpg" alt="Piwke cover" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 16px; box-shadow: 0 18px 50px rgba(0,0,0,.5)">
-<p style="margin: 14px 0 2px; font-family: Unbounded, sans-serif; font-weight: 700; font-size: 17px">Piwke</p>
-<p style="margin: 0; font-size: 14px; color: #b3a6cc">Single · 2025</p>
+<a href="https://sharmatix.bandcamp.com/track/ital-sharmatix-piwke" target="_blank" rel="noopener" class="lm-card">
+<img src="/assets/piwke.jpg" alt="Piwke cover" loading="lazy">
+<p class="lm-t">Piwke</p>
+<p class="lm-s">Single · 2025</p>
 </a>
-<a href="https://sharmatix.bandcamp.com/album/sharmatix-amitara-album" target="_blank" rel="noopener" style="display: block; color: #ffffff">
-<img src="/assets/amitara.jpg" alt="Amitara cover" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 16px; box-shadow: 0 18px 50px rgba(0,0,0,.5)">
-<p style="margin: 14px 0 2px; font-family: Unbounded, sans-serif; font-weight: 700; font-size: 17px">Amitara</p>
-<p style="margin: 0; font-size: 14px; color: #b3a6cc">Album · 9 tracks · 2025</p>
+<a href="https://sharmatix.bandcamp.com/album/sharmatix-amitara-album" target="_blank" rel="noopener" class="lm-card">
+<img src="/assets/amitara.jpg" alt="Amitara cover" loading="lazy">
+<p class="lm-t">Amitara</p>
+<p class="lm-s">Album · 9 tracks · 2025</p>
+</a>
+<a href="https://open.spotify.com/album/6iL34BbNi8cXnxTGhEIgVZ" target="_blank" rel="noopener" class="lm-card">
+<img src="/assets/signals.jpg" alt="Signals (Inner Cosmos Remix) cover" loading="lazy">
+<p class="lm-t">Signals (Inner Cosmos Remix)</p>
+<p class="lm-s">Remix · 2026</p>
+</a>
+<a href="https://open.spotify.com/album/54UI77wmwqINC81psE34rA" target="_blank" rel="noopener" class="lm-card">
+<img src="/assets/spore.jpg" alt="Spore Glitch cover" loading="lazy">
+<p class="lm-t">Spore Glitch</p>
+<p class="lm-s">Single · 2026</p>
+</a>
+<a href="https://open.spotify.com/album/6md6kJlPYMpL5JOuecURrc" target="_blank" rel="noopener" class="lm-card">
+<img src="/assets/wild.jpg" alt="Wild Circuit cover" loading="lazy">
+<p class="lm-t">Wild Circuit</p>
+<p class="lm-s">Single · 2026</p>
 </a>
 </div>
 </section>
